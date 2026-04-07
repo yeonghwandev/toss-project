@@ -1,0 +1,48 @@
+/* src/components/Consumption/Consumption.module.css */
+
+.container {
+    background-color: #ffffff;
+    margin: 8px 16px;
+    padding: 20px;
+    border-radius: 24px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.item:last-child { margin-bottom: 0; }
+
+.left { display: flex; align-items: center; }
+
+.icon { font-size: 30px; margin-right: 12px; }
+
+.dDayBadge {
+    width: 40px;
+    height: 40px;
+    background-color: #3182f6;
+    color: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 12px;
+    font-size: 14px;
+}
+
+.info .title { color: #6b7684; font-size: 14px; margin: 0; }
+.info .amount { color: #191f28; font-size: 18px; font-weight: bold; margin: 4px 0 0 0; }
+
+.badge {
+    background-color: #f2f4f6;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+    color: #4e5968;
+    font-size: 12px;
+    font-weight: 500;
+}

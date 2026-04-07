@@ -1,0 +1,26 @@
+/* src/pages/Main/Main.module.css */
+.mainContainer {
+  /* ...기존 padding 등... */
+  margin-top: 20px;      /* 헤더와의 간격 */
+  background-color: #fff; /* 컨테이너 배경색은 흰색으로 */
+  border-radius: 24px;   /* 전체적으로 아주 부드럽게! */
+  padding: 24px;         /* 안쪽 여백도 넉넉히 */
+}
+
+.sectionTitle {
+  /* "금고" 글씨 */
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #191f28;
+}
+
+/* src/pages/Main/Main.module.css */
+/* src/pages/Main/Main.module.css */
+.mainPage {
+    background-color: #f0f1f3; /* 토스 배경 회색 */
+    min-height: 100vh;         /* 최소 화면 높이 확보 */
+    display: flex;
+    flex-direction: column;
+    padding-top: 10px;         /* 헤더 아래 약간의 여유 */
+}

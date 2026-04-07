@@ -1,0 +1,40 @@
+/* src/components/AssetSection/AssetSection.module.css */
+
+.container {
+    background-color: #ffffff;
+    margin: 8px 16px;        /* 위아래 8px, 좌우 16px 여백 */
+    padding: 24px 20px;      /* 안쪽 여백 넉넉히 */
+    border-radius: 24px;     /* 토스 특유의 둥근 모서리 */
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.header h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #191f28;          /* 진한 회색 */
+    margin: 0;
+}
+
+.arrow {
+    color: #b0b8c1;
+    font-size: 18px;
+}
+
+.footerLink {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #f2f4f6; /* 연한 구분선 */
+    color: #4e5968;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}

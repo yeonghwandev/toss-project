@@ -1,0 +1,21 @@
+.container {
+    background-color: #fff;
+    margin: 12px 16px;
+    padding: 16px 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #191f28;
+}
+
+.arrow {
+    color: #b0b8c1;
+    font-size: 16px;
+}

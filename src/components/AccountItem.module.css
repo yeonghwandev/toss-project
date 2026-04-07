@@ -1,0 +1,50 @@
+/* AccountItem.module.css */
+
+.itemContainer {
+  display: flex;
+  justify-content: space-between; /* 왼쪽(아이콘+글자)과 오른쪽(버튼)을 양끝으로 */
+  align-items: center;
+  padding: 16px 20px;
+  background-color: #fff; /* 하얀색 배경 */
+}
+
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* 아이콘과 글자 사이 간격 */
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%; /* 동그란 아이콘 */
+}
+
+.textGroup {
+  display: flex;
+  flex-direction: column; /* 위아래로 배치 */
+  gap: 4px;
+}
+
+.title {
+  font-size: 14px;
+  color: #6b7684; /* 토스 특유의 회색 글자 */
+}
+
+.amount {
+  font-size: 18px;
+  font-weight: bold;
+  color: #191f28; /* 진한 검은색 */
+}
+
+.actionBtn {
+  padding: 8px 14px;
+  background-color: #f2f4f6;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #4e5968;
+  cursor: pointer;
+  
+}
